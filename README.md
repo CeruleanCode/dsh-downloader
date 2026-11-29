@@ -60,14 +60,14 @@ dsh plugin --profile desktop add @having5548/dsh-downloader
 从 GitHub Release 安装：
 
 ```bash
-dsh plugin --profile desktop add https://github.com/having5548/dsh-downloader/releases/latest/download/having5548-dsh-downloader-0.6.0.tgz
+dsh plugin --profile desktop add https://github.com/CeruleanCode/dsh-downloader/releases/latest/download/having5548-dsh-downloader-0.7.7.tgz
 ```
 
 本地打包安装：
 
 ```bash
 npm pack
-dsh plugin --profile desktop add having5548-dsh-downloader-0.6.0.tgz
+dsh plugin --profile desktop add having5548-dsh-downloader-0.7.7.tgz
 ```
 
 > profile 名：新版桌面端是 `desktop`，旧版 Web 端是 `web`。

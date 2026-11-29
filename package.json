@@ -14,11 +14,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/having5548/dsh-downloader.git"
+    "url": "git+https://github.com/CeruleanCode/dsh-downloader.git"
   },
-  "homepage": "https://github.com/having5548/dsh-downloader#readme",
+  "homepage": "https://github.com/CeruleanCode/dsh-downloader#readme",
   "bugs": {
-    "url": "https://github.com/having5548/dsh-downloader/issues"
+    "url": "https://github.com/CeruleanCode/dsh-downloader/issues"
   },
   "type": "module",
   "main": "lib/index.js",

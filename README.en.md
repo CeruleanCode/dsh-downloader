@@ -60,14 +60,14 @@ dsh plugin --profile desktop add @having5548/dsh-downloader
 From the GitHub release:
 
 ```bash
-dsh plugin --profile desktop add https://github.com/having5548/dsh-downloader/releases/latest/download/having5548-dsh-downloader-0.6.0.tgz
+dsh plugin --profile desktop add https://github.com/CeruleanCode/dsh-downloader/releases/latest/download/having5548-dsh-downloader-0.7.7.tgz
 ```
 
 Or build and install locally:
 
 ```bash
 npm pack
-dsh plugin --profile desktop add having5548-dsh-downloader-0.6.0.tgz
+dsh plugin --profile desktop add having5548-dsh-downloader-0.7.7.tgz
 ```
 
 > Profile name: the current Electron desktop app uses `desktop`; the older web CLI used `web`.
